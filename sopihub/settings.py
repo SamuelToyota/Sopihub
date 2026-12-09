@@ -42,3 +42,7 @@ STORAGES = {
 }
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+# Páginas estáticas em public/ (ex.: /confeitaria/ -> public/confeitaria/index.html)
+WHITENOISE_ROOT = BASE_DIR / "public"
+WHITENOISE_INDEX_FILE = True
